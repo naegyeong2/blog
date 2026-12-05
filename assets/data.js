@@ -6,7 +6,9 @@ window.SITE = {
     {
       "id": "travel24bella",
       "name": "감자의 여행정보",
-      "color": "#3182f6",
+      "color": "#6c8bb5",
+      "ink": "#4a6a96",
+      "soft": "#eaf0f7",
       "identity": "숙소 고르기부터 비용까지, 실속 여행 정보",
       "tags": [
         "국내숙소",
@@ -54,7 +56,9 @@ window.SITE = {
     {
       "id": "leenk0310",
       "name": "담요펭귄의 취미로그",
-      "color": "#10b981",
+      "color": "#2c3e66",
+      "ink": "#2c3e66",
+      "soft": "#e7eaf2",
       "identity": "직접 해보고 맡아보는 라이프스타일 리뷰",
       "tags": [
         "니치향수",
